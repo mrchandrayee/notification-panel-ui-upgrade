@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium interactive notification panel UI.">
+<title>Notification Panel UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>NOTIFICATION PANEL<br>UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+  <section class="showcase">
+    <div class="demo basic-demo" data-panel="basic">
+      <div class="demo-heading"><h2>BASIC PANEL UI</h2><button class="bell-button" aria-label="Toggle basic notifications"><span>♧</span><b class="badge-count">2</b></button></div>
+      <div class="notification-panel">
+        <div class="panel-header"><strong>Notifications</strong><button class="mark-read">Mark all as read</button></div>
+        <div class="tabs" role="group" aria-label="Filter notifications">
+          <span class="tab-slider"></span>
+          <button class="tab active" data-filter="all" aria-pressed="true">All</button>
+          <button class="tab" data-filter="unread" aria-pressed="false">Unread</button>
+        </div>
+        <div class="notification-list">
+          <article class="notification-item unread" data-id="reminder">
+            <div class="notice-icon">i</div><div class="notice-content"><strong>Reminder: Submit Report</strong><p>Don't forget to submit the quarterly report by 5 PM!</p><small>5 min ago</small></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item unread" data-id="alice">
+            <div class="avatar avatar-one">A</div><div class="notice-content"><strong>Alice updated the task #0293843</strong><p>Product Design Team · 5 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item" data-id="john">
+            <div class="avatar avatar-two">J</div><div class="notice-content"><strong>John mentioned you in task #06481093</strong><p>Product Design Team · 35 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item" data-id="ong">
+            <div class="avatar avatar-three">O</div><div class="notice-content"><strong>Ong asked to join the Product Design Team</strong><p>Product Design Team · 35 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+        </div>
+        <button class="see-all">See all notifications</button>
+      </div>
+    </div>
+
+    <div class="demo premium-demo" data-panel="premium">
+      <div class="demo-heading"><h2>PREMIUM PANEL UI</h2><button class="bell-button" aria-label="Toggle premium notifications"><span>♧</span><b class="badge-count">2</b></button></div>
+      <div class="notification-panel">
+        <div class="panel-header"><strong>Notifications</strong><button class="mark-read">✓ Mark all as read</button></div>
+        <div class="tabs" role="group" aria-label="Filter notifications">
+          <span class="tab-slider"></span>
+          <button class="tab active" data-filter="all" aria-pressed="true">All</button>
+          <button class="tab" data-filter="unread" aria-pressed="false">Unread</button>
+        </div>
+        <div class="notification-list">
+          <article class="notification-item unread" data-id="reminder">
+            <div class="notice-icon">i</div><div class="notice-content"><strong>Reminder: Submit Report</strong><p>Don't forget to submit the quarterly report by 5 PM!</p><small>5 min ago</small></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item unread" data-id="alice">
+            <div class="avatar avatar-one">A</div><div class="notice-content"><strong>Alice updated the task #0293843</strong><p>Product Design Team · 5 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item" data-id="john">
+            <div class="avatar avatar-two">J</div><div class="notice-content"><strong>John mentioned you in task #06481093</strong><p>Product Design Team · 35 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+          <article class="notification-item" data-id="ong">
+            <div class="avatar avatar-three">O</div><div class="notice-content"><strong>Ong asked to join the Product Design Team</strong><p>Product Design Team · 35 min ago</p></div>
+            <span class="unread-dot"></span><button class="item-menu" aria-label="Notification options">⋮</button>
+          </article>
+        </div>
+        <button class="see-all">☷ &nbsp;See all notifications&nbsp; →</button>
+      </div>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  <section class="code-preview" aria-label="Code snippets">
+    <div class="code-window"><div class="window-head"><i></i><i></i><i></i><span>HTML</span></div><pre><code>&lt;div class="notification-panel"&gt;
+  &lt;div class="panel-header"&gt;&lt;/div&gt;
+  &lt;div class="tabs" role="group"&gt;
+    &lt;span class="tab-slider"&gt;&lt;/span&gt;
+    &lt;button class="tab active"
+      data-filter="all"&gt;All&lt;/button&gt;
+    &lt;button class="tab"
+      data-filter="unread"&gt;Unread&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class="notification-list"&gt;
+    &lt;article class="notification-item unread"&gt;
+      &lt;div class="notice-icon"&gt;i&lt;/div&gt;
+      &lt;div class="notice-content"&gt;...&lt;/div&gt;
+      &lt;button class="item-menu"&gt;⋮&lt;/button&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+  &lt;button class="see-all"&gt;See all notifications&lt;/button&gt;
+&lt;/div&gt;</code></pre></div>
+    <div class="code-window"><div class="window-head"><i></i><i></i><i></i><span>CSS</span></div><pre><code>.premium-demo .tab-slider {
+  background: linear-gradient(110deg,
+    #456bff, #9148f5);
+  box-shadow: 0 4px 12px #7455ef35;
+  transform: translateX(0%);
+  transition: all .38s cubic-bezier(.22,1,.36,1);
+}
+.premium-demo .tabs[data-active="unread"]
+.tab-slider { transform: translateX(100%); }
+.premium-demo .notification-item.unread {
+  border-color: #e4dff7;
+  background: linear-gradient(115deg,
+    #f3f1ff, #fcfbff);
+}
+.notification-item.is-entering {
+  animation: notificationEnter .3s ease both;
+}</code></pre></div>
+    <div class="code-window js-window"><div class="window-head"><i></i><i></i><i></i><span>JavaScript</span></div><pre><code>if (premium) item.classList.add("is-hiding");
+setTimeout(() =&gt; {
+  item.hidden = true;
+  item.classList.remove("is-hiding");
+}, 180);
+item.classList.add("is-entering");</code></pre></div>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body></html>
